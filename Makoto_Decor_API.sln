@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Makoto_Decor_API", "Makoto_Decor_API.csproj", "{B278C676-AC75-4DF0-85E6-2DF9376F8F94}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B278C676-AC75-4DF0-85E6-2DF9376F8F94}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B278C676-AC75-4DF0-85E6-2DF9376F8F94}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B278C676-AC75-4DF0-85E6-2DF9376F8F94}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B278C676-AC75-4DF0-85E6-2DF9376F8F94}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B6946DE8-4D10-4DB5-BD3D-55FC5D316E10}
+	EndGlobalSection
+EndGlobal
